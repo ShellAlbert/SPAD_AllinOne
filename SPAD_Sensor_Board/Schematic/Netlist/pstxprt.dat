@@ -1,0 +1,2068 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 25.1.0 d001Dec-01-2026 at 09:32:51 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='SPAD_SENSOR';
+ POST_TIME='Jul 18 2026 01:42:06';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ C1 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS21690@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins21690@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins21690@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1310,140)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1310,140,1330,150)',
+ SECTION='';
+
+PART_NAME
+ C10 'CAP NP_C0402_SMT_4.7PF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29665@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29665@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29665@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,70)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(530,70,550,80)',
+ SECTION='';
+
+PART_NAME
+ C11 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS37029@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins37029@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins37029@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1500,440)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1500,440,1510,460)',
+ SECTION='';
+
+PART_NAME
+ C12 'CAP NP_C0402_SMT_4.7PF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS17618@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins17618@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins17618@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(930,150)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(930,150,950,160)',
+ SECTION='';
+
+PART_NAME
+ C13 'CAP NP_C0402_SMT_1UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS18483@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins18483@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins18483@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1090,240)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1090,240,1110,250)',
+ SECTION='';
+
+PART_NAME
+ C14 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS18663@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins18663@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins18663@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(890,150)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(890,150,910,160)',
+ SECTION='';
+
+PART_NAME
+ C15 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS870@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins870@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins870@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1090,460)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1090,460,1100,480)',
+ SECTION='';
+
+PART_NAME
+ C16 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS45577@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins45577@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins45577@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1280,560)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1280,560,1290,580)',
+ SECTION='';
+
+PART_NAME
+ C17 'CAP NP_C0402_SMT_5PF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS494@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins494@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins494@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,480)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(840,480,860,490)',
+ SECTION='';
+
+PART_NAME
+ C18 'CAP NP_C0402_SMT_1NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS38982@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins38982@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins38982@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1190,500)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1190,500,1200,520)',
+ SECTION='';
+
+PART_NAME
+ C19 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS18057@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins18057@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins18057@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,160)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,160,1170,170)',
+ SECTION='';
+
+PART_NAME
+ C2 'CAP NP_C0402_SMT_1UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS22301@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins22301@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins22301@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,210)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,210,1370,220)',
+ SECTION='';
+
+PART_NAME
+ C20 'CAP NP_C0603_SMT_100NF/100V':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS24030@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins24030@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins24030@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(710,380)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(710,380,720,400)',
+ SECTION='';
+
+PART_NAME
+ C21 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS731@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins731@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins731@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(920,550)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(920,550,930,570)',
+ SECTION='';
+
+PART_NAME
+ C22 'CAP NP_C0603_SMT_1UF/100V':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS23989@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins23989@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins23989@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(600,380)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(600,380,610,400)',
+ SECTION='';
+
+PART_NAME
+ C24 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS87534@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins87534@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins87534@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,830)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,830,1370,840)',
+ SECTION='';
+
+PART_NAME
+ C26 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS8311@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins8311@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins8311@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(240,320)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(240,320,260,330)',
+ SECTION='';
+
+PART_NAME
+ C28 'CAP NP_C0402_SMT_1NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS54310@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins54310@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins54310@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,580)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(530,580,540,600)',
+ SECTION='';
+
+PART_NAME
+ C29 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS12908@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins12908@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins12908@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,780)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,780,270,790)',
+ SECTION='';
+
+PART_NAME
+ C3 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29721@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29721@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29721@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(750,80)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(750,80,770,90)',
+ SECTION='';
+
+PART_NAME
+ C30 'CAP NP_C0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS42273@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins42273@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins42273@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1440,960)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1440,960,1450,980)',
+ SECTION='';
+
+PART_NAME
+ C31 'CAP NP_C0402_SMT_1NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS51051@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins51051@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins51051@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1590,910)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1590,910,1610,920)',
+ SECTION='';
+
+PART_NAME
+ C32 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS87612@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins87612@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins87612@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1410,830)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1410,830,1430,840)',
+ SECTION='';
+
+PART_NAME
+ C33 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS5805@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins5805@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins5805@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(480,660)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(480,660,500,670)',
+ SECTION='';
+
+PART_NAME
+ C34 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS64530@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins64530@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins64530@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(440,1010)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(440,1010,460,1020)',
+ SECTION='';
+
+PART_NAME
+ C35 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS12125@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins12125@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins12125@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(360,680)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(360,680,370,700)',
+ SECTION='';
+
+PART_NAME
+ C36 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS87560@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins87560@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins87560@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1370,830)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1370,830,1390,840)',
+ SECTION='';
+
+PART_NAME
+ C37 'CAP NP_C0402_SMT_33PF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS16801@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins16801@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins16801@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(170,1100)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(170,1100,190,1110)',
+ SECTION='';
+
+PART_NAME
+ C38 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS55304@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins55304@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins55304@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,540)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,540,260,560)',
+ SECTION='';
+
+PART_NAME
+ C39 'CAP NP_C0402_SMT_33PF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS14634@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins14634@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins14634@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(140,930)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(140,930,160,940)',
+ SECTION='';
+
+PART_NAME
+ C4 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS21152@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins21152@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins21152@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1560,180)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1560,180,1580,190)',
+ SECTION='';
+
+PART_NAME
+ C40 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS87586@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins87586@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins87586@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1390,830)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1390,830,1410,840)',
+ SECTION='';
+
+PART_NAME
+ C41 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS16645@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins16645@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins16645@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(140,1000)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(140,1000,150,1020)',
+ SECTION='';
+
+PART_NAME
+ C42 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS13825@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins13825@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins13825@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(110,830)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(110,830,120,850)',
+ SECTION='';
+
+PART_NAME
+ C43 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS103018@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins103018@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins103018@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1430,830)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1430,830,1450,840)',
+ SECTION='';
+
+PART_NAME
+ C5 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29649@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29649@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29649@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(490,70)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(490,70,510,80)',
+ SECTION='';
+
+PART_NAME
+ C6 'CAP NP_C0402_SMT_1UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29801@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29801@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29801@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(690,160)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(690,160,710,170)',
+ SECTION='';
+
+PART_NAME
+ C7 'CAP NP_C0402_SMT_100NF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS51812@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins51812@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins51812@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1560,100)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1560,100,1570,120)',
+ SECTION='';
+
+PART_NAME
+ C8 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS25661@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins25661@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins25661@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1560,80)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1560,80,1570,100)',
+ SECTION='';
+
+PART_NAME
+ C9 'CAP NP_C0603_SMT_10UF':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS26189@DISCRETE.CAP NP.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins26189@discrete.\cap np.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins26189@discrete.\cap np.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1410,60)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1410,60,1430,70)',
+ SECTION='';
+
+PART_NAME
+ D1 'DIODE SCHOTTKY_SOD-123_1N4148W-E3-08':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29501@DISCRETE.DIODE SCHOTTKY.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29501@discrete.\diode schottky.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29501@discrete.\diode schottky.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(590,30)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(590,30,620,50)',
+ SECTION='';
+
+PART_NAME
+ D2 'DIODE SCHOTTKY_SOD-123_1N4148W-E3-08':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS69873@DISCRETE.DIODE SCHOTTKY.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins69873@discrete.\diode schottky.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins69873@discrete.\diode schottky.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1440,120)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(1440,120,1470,140)',
+ SECTION='';
+
+PART_NAME
+ D3 'DIODE ZENER_SC-90_TDZ5V6J,115':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS66268@DISCRETE.DIODE ZENER.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins66268@discrete.\diode zener.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins66268@discrete.\diode zener.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(910,930)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(910,930,930,960)',
+ SECTION='';
+
+PART_NAME
+ D4 'DIODE SCHOTTKY_SOD-123_1N4148W-E3-08':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS17702@DISCRETE.DIODE SCHOTTKY.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins17702@discrete.\diode schottky.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins17702@discrete.\diode schottky.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(990,110)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(990,110,1020,130)',
+ SECTION='';
+
+PART_NAME
+ D5 'DIODE 34/DD_0_SC-90_BAT46WJ,115':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS6963@SPAD_SENSOR.DIODE 34/DD_0.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins6963@spad_sensor.\diode 34/dd_0.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins6963@spad_sensor.\diode 34/dd_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(410,340)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(410,340,440,360)',
+ SECTION='';
+
+PART_NAME
+ D6 'DIODE 34/DD_0_SC-90_BAT46WJ,115':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS7988@SPAD_SENSOR.DIODE 34/DD_0.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins7988@spad_sensor.\diode 34/dd_0.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins7988@spad_sensor.\diode 34/dd_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(240,230)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(240,230,260,260)',
+ SECTION='';
+
+PART_NAME
+ D7 'S13360_S13360-6075CS_S13360':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS84673@LIBRARY2.S13360.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins84673@library2.\s13360.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins84673@library2.\s13360.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(640,420)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(640,420,670,470)',
+ SECTION='';
+
+PART_NAME
+ F1 'FUSE_FUSE_0603_0ZCM0003FF2G':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS69623@DISCRETE.FUSE.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins69623@discrete.\fuse.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins69623@discrete.\fuse.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(830,990)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(830,990,850,1020)',
+ SECTION='';
+
+PART_NAME
+ J1 'HEADER1X4_CONN_SMD_1X4P_2D54MM_ ZX-XH2.54-4PLT':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS65001@LIBRARY2.HEADER1X4.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins65001@library2.\header1x4.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins65001@library2.\header1x4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(920,1030)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(920,1030,940,1080)',
+ SECTION='';
+
+PART_NAME
+ J2 'HEADER1X2_CONN_SMD_1X2P_2D54MM_ HX 2.54-2P WT':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS69978@LIBRARY2.HEADER1X2.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins69978@library2.\header1x2.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins69978@library2.\header1x2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1280,50)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(1280,50,1310,80)',
+ SECTION='';
+
+PART_NAME
+ J4 'IPEX_IPEX_SMD_4P_IPEX':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS59987@LIBRARY2.IPEX.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins59987@library2.\ipex.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins59987@library2.\ipex.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1190,440)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1190,440,1230,460)',
+ SECTION='';
+
+PART_NAME
+ J5 'IPEX_IPEX_SMD_4P_IPEX':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS59303@LIBRARY2.IPEX.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins59303@library2.\ipex.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins59303@library2.\ipex.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(700,530)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(700,530,740,550)',
+ SECTION='';
+
+PART_NAME
+ J6 'IPEX_IPEX_SMD_4P_IPEX':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS61253@LIBRARY2.IPEX.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins61253@library2.\ipex.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins61253@library2.\ipex.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,810)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,810,1560,830)',
+ SECTION='';
+
+PART_NAME
+ J7 'HEADER1X20_FPC_SMD_1X20P_1D0MM_1.0K-FX-20PWB-RL':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS48813@LIBRARY2.HEADER1X20.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins48813@library2.\header1x20.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins48813@library2.\header1x20.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1030,910)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(1030,910,1090,1120)',
+ SECTION='';
+
+PART_NAME
+ J8 'IPEX_IPEX_SMD_4P_IPEX':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS94576@LIBRARY2.IPEX.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins94576@library2.\ipex.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins94576@library2.\ipex.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(50,360)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(50,360,90,380)',
+ SECTION='';
+
+PART_NAME
+ L1 'INDUCTOR_IND_SMD_7X6D6MM_FXL0630-470-M/47UH':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS21122@DISCRETE.INDUCTOR.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins21122@discrete.\inductor.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins21122@discrete.\inductor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1510,150)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1510,150,1550,160)',
+ SECTION='';
+
+PART_NAME
+ L2 'INDUCTOR_IND_SMD_4D6X4D1MM_SRG0420-100-M/10UH':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29517@DISCRETE.INDUCTOR.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29517@discrete.\inductor.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29517@discrete.\inductor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(660,30)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(660,30,700,40)',
+ SECTION='';
+
+PART_NAME
+ L3 'INDUCTOR_IND_SMD_4D6X4D1MM_SRG0420-100-M/10UH':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS17644@DISCRETE.INDUCTOR.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins17644@discrete.\inductor.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins17644@discrete.\inductor.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1060,110)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1060,110,1100,120)',
+ SECTION='';
+
+PART_NAME
+ Q1 'SI2301CDS-T1-GE3_SOT-23-3_SI2301CDS-T1-GE3':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS67184@LIBRARY2.SI2301CDS-T1-GE3.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins67184@library2.\si2301cds-t1-ge3.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins67184@library2.\si2301cds-t1-ge3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(870,900)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(870,900,890,940)',
+ SECTION='';
+
+PART_NAME
+ Q2 '2N7002E_SOT-23-3_2N7002E':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS7274@LIBRARY2.2N7002E.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins7274@library2.\2n7002e.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins7274@library2.\2n7002e.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(370,280)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(370,280,410,300)',
+ SECTION='';
+
+PART_NAME
+ Q3 '2N7002E_SOT-23-3_2N7002E':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS5973@LIBRARY2.2N7002E.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins5973@library2.\2n7002e.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins5973@library2.\2n7002e.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(370,430)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(370,430,410,450)',
+ SECTION='';
+
+PART_NAME
+ Q4 '2N7002E_SOT-23-3_2N7002E':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS7574@LIBRARY2.2N7002E.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins7574@library2.\2n7002e.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins7574@library2.\2n7002e.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(310,370)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(310,370,350,390)',
+ SECTION='';
+
+PART_NAME
+ R1 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS20604@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins20604@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins20604@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1280,110)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1280,110,1310,130)',
+ SECTION='';
+
+PART_NAME
+ R10 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29533@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29533@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29533@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(780,30)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(780,30,810,50)',
+ SECTION='';
+
+PART_NAME
+ R11 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS26383@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins26383@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins26383@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1370,40)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1370,40,1400,60)',
+ SECTION='';
+
+PART_NAME
+ R12 'R_R0402_SMT_1M':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29633@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29633@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29633@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,60)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,60,580,90)',
+ SECTION='';
+
+PART_NAME
+ R13 'R_R0402_SMT_73.2K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29777@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29777@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29777@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,130)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,130,580,160)',
+ SECTION='';
+
+PART_NAME
+ R14 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29817@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29817@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29817@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,180)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,180,580,210)',
+ SECTION='';
+
+PART_NAME
+ R15 'R_R0402_SMT_10R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS24826@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins24826@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins24826@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(960,310)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(960,310,980,340)',
+ SECTION='';
+
+PART_NAME
+ R16 'R_R0402_SMT_100R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS19609@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins19609@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins19609@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(960,260)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(960,260,980,290)',
+ SECTION='';
+
+PART_NAME
+ R17 'R_R0402_SMT_29.4K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS17851@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins17851@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins17851@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(960,210)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(960,210,980,240)',
+ SECTION='';
+
+PART_NAME
+ R18 'R_R0402_SMT_1M':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS17825@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins17825@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins17825@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(960,140)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(960,140,980,170)',
+ SECTION='';
+
+PART_NAME
+ R19 'R_R0402_SMT_6.81K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS36080@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins36080@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins36080@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1310,440)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1310,440,1330,470)',
+ SECTION='';
+
+PART_NAME
+ R2 'R_R0402_SMT_3.3M':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS20724@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins20724@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins20724@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1340,130)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1340,130,1360,160)',
+ SECTION='';
+
+PART_NAME
+ R20 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS32768@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins32768@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins32768@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1270,480)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1270,480,1300,500)',
+ SECTION='';
+
+PART_NAME
+ R21 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS18824@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins18824@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins18824@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(850,110)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(850,110,880,130)',
+ SECTION='';
+
+PART_NAME
+ R22 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS18408@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins18408@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins18408@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1180,110)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1180,110,1210,130)',
+ SECTION='';
+
+PART_NAME
+ R23 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS39021@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins39021@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins39021@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1230,520)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1230,520,1250,550)',
+ SECTION='';
+
+PART_NAME
+ R24 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS304@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins304@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins304@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(870,470)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(870,470,890,500)',
+ SECTION='';
+
+PART_NAME
+ R25 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS51@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins51@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins51@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(620,340)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(620,340,640,370)',
+ SECTION='';
+
+PART_NAME
+ R26 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS250@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins250@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins250@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(680,340)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(680,340,700,370)',
+ SECTION='';
+
+PART_NAME
+ R27 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS47516@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins47516@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins47516@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1210,580)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1210,580,1240,600)',
+ SECTION='';
+
+PART_NAME
+ R28 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS47369@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins47369@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins47369@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1280,580)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1280,580,1310,600)',
+ SECTION='';
+
+PART_NAME
+ R29 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS402@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins402@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins402@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(790,500)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(790,500,820,520)',
+ SECTION='';
+
+PART_NAME
+ R3 'R_R0402_SMT_459K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS20763@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins20763@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins20763@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1310,200)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1310,200,1330,230)',
+ SECTION='';
+
+PART_NAME
+ R30 'R_R0402_SMT_4.7K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS693@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins693@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins693@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(910,570)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(910,570,940,590)',
+ SECTION='';
+
+PART_NAME
+ R31 'R_R0402_SMT_4.7K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS667@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins667@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins667@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,570)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(840,570,870,590)',
+ SECTION='';
+
+PART_NAME
+ R32 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS47329@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins47329@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins47329@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1210,590)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1210,590,1240,610)',
+ SECTION='';
+
+PART_NAME
+ R35 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS9236@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins9236@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins9236@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(410,30)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(410,30,440,50)',
+ SECTION='';
+
+PART_NAME
+ R36 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS9787@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins9787@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins9787@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(410,40)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(410,40,440,60)',
+ SECTION='';
+
+PART_NAME
+ R37 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS30473@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins30473@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins30473@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(300,200)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(300,200,330,220)',
+ SECTION='';
+
+PART_NAME
+ R4 'R_R0402_SMT_511K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS28619@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins28619@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins28619@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1590,180)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1590,180,1610,210)',
+ SECTION='';
+
+PART_NAME
+ R42 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS71487@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins71487@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins71487@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(580,500)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(580,500,610,520)',
+ SECTION='';
+
+PART_NAME
+ R43 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS77@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins77@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins77@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(650,540)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(650,540,670,570)',
+ SECTION='';
+
+PART_NAME
+ R44 'R_R0402_SMT_50R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS6481@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins6481@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins6481@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(650,620)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(650,620,670,650)',
+ SECTION='';
+
+PART_NAME
+ R45 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS7870@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins7870@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins7870@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(270,290)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(270,290,300,310)',
+ SECTION='';
+
+PART_NAME
+ R46 'R_R0402_SMT_33R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS6311@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins6311@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins6311@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(300,440)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(300,440,330,460)',
+ SECTION='';
+
+PART_NAME
+ R47 'R_R0402_SMT_6.8K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS5046@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins5046@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins5046@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(510,640)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(510,640,540,660)',
+ SECTION='';
+
+PART_NAME
+ R48 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS5115@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins5115@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins5115@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(480,610)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(480,610,500,640)',
+ SECTION='';
+
+PART_NAME
+ R49 'R_R0402_SMT_10K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS12872@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins12872@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins12872@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(280,760)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(280,760,310,780)',
+ SECTION='';
+
+PART_NAME
+ R5 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS23361@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins23361@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins23361@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1410,250)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1410,250,1440,270)',
+ SECTION='';
+
+PART_NAME
+ R50 'R_R0402_SMT_33R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS56325@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins56325@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins56325@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,640)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,640,270,670)',
+ SECTION='';
+
+PART_NAME
+ R51 'R_R0402_SMT_33R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS7604@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins7604@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins7604@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(240,380)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(240,380,270,400)',
+ SECTION='';
+
+PART_NAME
+ R52 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS42084@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins42084@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins42084@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1370,960)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1370,960,1400,980)',
+ SECTION='';
+
+PART_NAME
+ R53 'R_R0402_SMT_5.8M':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS7906@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins7906@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins7906@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,240)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,240,210,270)',
+ SECTION='';
+
+PART_NAME
+ R54 'R_R0402_SMT_6.8K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS12856@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins12856@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins12856@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(210,760)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(210,760,240,780)',
+ SECTION='';
+
+PART_NAME
+ R55 'R_R0402_SMT_6.8K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS4984@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins4984@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins4984@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(440,640)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(440,640,470,660)',
+ SECTION='';
+
+PART_NAME
+ R56 'R_R0402_SMT_6.81K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS54422@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins54422@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins54422@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(440,530)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(440,530,460,560)',
+ SECTION='';
+
+PART_NAME
+ R57 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS54593@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins54593@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins54593@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(470,560)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(470,560,500,580)',
+ SECTION='';
+
+PART_NAME
+ R58 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS42239@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins42239@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins42239@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1440,940)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1440,940,1470,960)',
+ SECTION='';
+
+PART_NAME
+ R59 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS42048@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins42048@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins42048@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1370,940)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1370,940,1400,960)',
+ SECTION='';
+
+PART_NAME
+ R6 'R_R0402_SMT_10K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS21557@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins21557@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins21557@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,230)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,230,1550,250)',
+ SECTION='';
+
+PART_NAME
+ R60 'R_R0402_SMT_33R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS17027@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins17027@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins17027@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(480,790)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(480,790,500,820)',
+ SECTION='';
+
+PART_NAME
+ R61 'R_R0402_SMT_49.9R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS51136@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins51136@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins51136@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1500,1010)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1500,1010,1530,1030)',
+ SECTION='';
+
+PART_NAME
+ R62 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS16685@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins16685@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins16685@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(170,1030)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(170,1030,190,1060)',
+ SECTION='';
+
+PART_NAME
+ R63 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS48951@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins48951@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins48951@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1010)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1010,1180,1030)',
+ SECTION='';
+
+PART_NAME
+ R64 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS48981@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins48981@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins48981@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1020)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1020,1180,1040)',
+ SECTION='';
+
+PART_NAME
+ R65 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS49017@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins49017@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins49017@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1030)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1030,1180,1050)',
+ SECTION='';
+
+PART_NAME
+ R66 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS49043@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins49043@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins49043@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1040)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1040,1180,1060)',
+ SECTION='';
+
+PART_NAME
+ R67 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS49069@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins49069@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins49069@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1050)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1050,1180,1070)',
+ SECTION='';
+
+PART_NAME
+ R68 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS49095@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins49095@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins49095@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1060)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1060,1180,1080)',
+ SECTION='';
+
+PART_NAME
+ R69 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS49121@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins49121@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins49121@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1070)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1070,1180,1090)',
+ SECTION='';
+
+PART_NAME
+ R7 'R_R0402_SMT_100K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS28655@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins28655@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins28655@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1590,250)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1590,250,1610,280)',
+ SECTION='';
+
+PART_NAME
+ R70 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS49147@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins49147@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins49147@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1080)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1080,1180,1100)',
+ SECTION='';
+
+PART_NAME
+ R71 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS49173@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins49173@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins49173@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1090)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1090,1180,1110)',
+ SECTION='';
+
+PART_NAME
+ R72 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS14489@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins14489@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins14489@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(140,860)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(140,860,160,890)',
+ SECTION='';
+
+PART_NAME
+ R73 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS49417@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins49417@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins49417@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,990)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,990,1180,1010)',
+ SECTION='';
+
+PART_NAME
+ R74 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS49447@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins49447@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins49447@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1000)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1000,1180,1020)',
+ SECTION='';
+
+PART_NAME
+ R75 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS50816@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins50816@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins50816@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,1100)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,1100,1180,1120)',
+ SECTION='';
+
+PART_NAME
+ R76 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS90548@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins90548@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins90548@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1140,910)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1140,910,1170,930)',
+ SECTION='';
+
+PART_NAME
+ R77 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS90861@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins90861@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins90861@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,950)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,950,1180,970)',
+ SECTION='';
+
+PART_NAME
+ R78 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS90887@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins90887@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins90887@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,960)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,960,1180,980)',
+ SECTION='';
+
+PART_NAME
+ R79 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS91909@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins91909@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins91909@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,970)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,970,1180,990)',
+ SECTION='';
+
+PART_NAME
+ R8 'R_R0402_SMT_1K':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS67905@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins67905@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins67905@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(860,970)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(860,970,880,1000)',
+ SECTION='';
+
+PART_NAME
+ R80 'R_R0402_SMT_DNI':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS91935@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins91935@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins91935@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1150,980)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1150,980,1180,1000)',
+ SECTION='';
+
+PART_NAME
+ R9 'R_R0402_SMT_0R':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS25000@DISCRETE.R.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins25000@discrete.\r.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins25000@discrete.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1590,110)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1590,110,1610,140)',
+ SECTION='';
+
+PART_NAME
+ U1 'MAX15062CATA+T_TDFN-8_MAX15062CATA+T':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS28087@LIBRARY2.MAX15062CATA+T.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins28087@library2.\max15062cata+t.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins28087@library2.\max15062cata+t.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1390,150)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1390,150,1490,230)',
+ SECTION='';
+
+PART_NAME
+ U10 '74LVC1G123_TSSOP-8_74LVC1G123':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS16701@LIBRARY2.74LVC1G123.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins16701@library2.\74lvc1g123.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins16701@library2.\74lvc1g123.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(230,1030)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(230,1030,340,1080)',
+ SECTION='';
+
+PART_NAME
+ U11 '74LVC1G123_TSSOP-8_74LVC1G123':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS3464@LIBRARY2.74LVC1G123.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins3464@library2.\74lvc1g123.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins3464@library2.\74lvc1g123.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(200,860)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(200,860,310,910)',
+ SECTION='';
+
+PART_NAME
+ U12 '74HC14PW,118_TSSOP-14_74HC14PW,118':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS62077@LIBRARY2.74HC14PW,118.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins62077@library2.\74hc14pw,118.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins62077@library2.\74hc14pw,118.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(380,920)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(380,920,430,1000)',
+ SECTION='';
+
+PART_NAME
+ U2 'LT8330ES6_TSOT-23-6_LT8330ES6':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS29681@LIBRARY2.LT8330ES6.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins29681@library2.\lt8330es6.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins29681@library2.\lt8330es6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(640,70)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(640,70,720,130)',
+ SECTION='';
+
+PART_NAME
+ U3 'SPX5205M5-L-5-0/TR_SOT-23-5_SPX5205M5-L-5-0/TR':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS25319@LIBRARY2.SPX5205M5-L-5-0/TR.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins25319@library2.\spx5205m5-l-5-0/tr.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins25319@library2.\spx5205m5-l-5-0/tr.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1460,40)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(1460,40,1530,80)',
+ SECTION='';
+
+PART_NAME
+ U4 'OPA855IDSGR_WSON-8-EP_OPA855IDSGR':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS35946@LIBRARY2.OPA855IDSGR.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins35946@library2.\opa855idsgr.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins35946@library2.\opa855idsgr.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1360,440)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1360,440,1460,520)',
+ SECTION='';
+
+PART_NAME
+ U5 'LT8330ES6_TSOT-23-6_LT8330ES6':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS17490@LIBRARY2.LT8330ES6.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins17490@library2.\lt8330es6.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins17490@library2.\lt8330es6.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1040,150)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(1040,150,1120,210)',
+ SECTION='';
+
+PART_NAME
+ U6 'OPA855IDSGR_WSON-8-EP_OPA855IDSGR':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS156@LIBRARY2.OPA855IDSGR.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins156@library2.\opa855idsgr.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins156@library2.\opa855idsgr.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(950,460)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(950,460,1050,540)',
+ SECTION='';
+
+PART_NAME
+ U8 'ADCMP600BRJZ-REEL7_SOT-23-5_ADCMP600BRJZ-REEL7':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS10427@LIBRARY2.ADCMP600BRJZ-REEL7.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins10427@library2.\adcmp600brjz-reel7.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins10427@library2.\adcmp600brjz-reel7.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(300,710)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(300,710,380,750)',
+ SECTION='';
+
+PART_NAME
+ U9 'OPA855IDSGR_WSON-8-EP_OPA855IDSGR':;
+
+SECTION_NUMBER 1
+ '@SPAD_SENSOR.SCHEMATIC1(SCH_1):INS53097@LIBRARY2.OPA855IDSGR.NORMAL(CHIPS)':
+ C_PATH='@spad_sensor.schematic1(sch_1):ins53097@library2.\opa855idsgr.normal\(chips)',
+ P_PATH='@spad_sensor.schematic1(sch_1):page1_ins53097@library2.\opa855idsgr.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(310,520)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(310,520,410,600)',
+ SECTION='';
+
+END.

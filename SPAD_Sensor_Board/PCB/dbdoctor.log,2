@@ -1,0 +1,32 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    DBDOCTOR                                                         )
+(                                                                     )
+(    Drawing          : SensorBrd_Nov27-2.brd                         )
+(    Software Version : 25.1S050                                      )
+(    Date/Time        : Tue Dec  1 10:10:00 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+
+ERROR: in CONNECT LINE (18.4000 1.2000) - (18.0259 1.2000)
+  class = ETCH
+  subclass = TOP 
+  ERROR(SPMHA1-415): Line segments cannot overlap.
+   Error was fixed.
+
+Number of Xnets before update: 0        after update: 0
+Number of Diff Pairs before update: 0   after update: 0
+
+ Purging all unused user-defined subclasses:
+  BOARD GEOMETRY / NCROUTE_PATH
+  ANALYSIS / __EPB_SCRATCH_ACON_SPACE_POLY (Films: DRILL_SYMBOL)
+ Number of empty subclasses deleted : 2.
+
+Regenerating DRC
+  Original DRC errors:   260
+  Updated DRC errors:    261
+  DRC elapsed time:      00:00:01
+
+0 warnings, 1 errors detected, 1 errors  fixed.

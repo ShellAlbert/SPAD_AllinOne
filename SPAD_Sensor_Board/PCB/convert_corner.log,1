@@ -1,0 +1,43 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Auto-interactive Convert Corner - Aicc                           )
+(                                                                     )
+(    Drawing          : SensorBrd_Nov27-2.brd                         )
+(    Software Version : 25.1S050                                      )
+(    Date/Time        : Tue Dec  1 09:19:02 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+CommandStart AiCC ************************************************************
+
+Convert Corner Parameters:
+Convert Type:           ARC
+Allow in cns areas:     Yes
+Preferred Radius Size:  5x Line Width
+Min Radius Size:        1x Line Width
+Allow DRCs:             No
+
+Result: 3 of 15 failed to convert
+
+Cline vertex:xy (14.6000 -4.7750)	subclass: TOP	net_name: N37319 
+Cline vertex:xy (14.6000 -4.4000)	subclass: TOP	net_name: N37319 
+Cline vertex:xy (14.8824 -4.1176)	subclass: TOP	net_name: N37319 
+
+CommandEnd AiCC **************************************************************
+CommandStart AiCC ************************************************************
+
+Convert Corner Parameters:
+Convert Type:           ARC
+Allow in cns areas:     Yes
+Preferred Radius Size:  5x Line Width
+Min Radius Size:        1x Line Width
+Allow DRCs:             No
+
+Result: 3 of 13 failed to convert
+
+Cline vertex:xy (14.6000 -4.7750)	subclass: TOP	net_name: N37319 
+Cline vertex:xy (14.6000 -4.4000)	subclass: TOP	net_name: N37319 
+Cline vertex:xy (14.8824 -4.1176)	subclass: TOP	net_name: N37319 
+
+CommandEnd AiCC **************************************************************

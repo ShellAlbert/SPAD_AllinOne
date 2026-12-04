@@ -1,6 +1,6 @@
 (ExpressProject "SPAD_Sensor"
   (ProjectVersion "19981106")
-  (SoftwareVersion "25.1 S050 (4459063)  [7/18/2026]-[11/30/26]")
+  (SoftwareVersion "25.1 S050 (4459063)  [7/18/2026]-[12/01/26]")
   (ProjectType "PCB")
   (Folder "Design Resources"
     (Folder "Library"
@@ -224,14 +224,22 @@
          "SCHEMATIC1")
       (Path "Design Resources" "Library")
       (Path "Outputs")
-      (Path "Logs")
-      (Select "Design Resources"
-         "Z:\openSuseDir\GithubDir\SPAD_AllinOne\SPAD_Sensor_Board\Schematic\spad_sensor.dsn"
-         "SCHEMATIC1" "PAGE1"))
+      (Path "Logs"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
         (Placement "44 0 1 -1 -1 -1 -1 0 200 0 635"))
-      (Tab 0)))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1501 24 653")
+        (Scroll "5064 3036")
+        (Zoom "400")
+        (Occurrence "/"))
+      (Path
+         "Z:\OPENSUSEDIR\GITHUBDIR\SPAD_ALLINONE\SPAD_SENSOR_BOARD\SCHEMATIC\SPAD_SENSOR.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1")))
   (ISPCBBASICLICENSE "false"))

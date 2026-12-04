@@ -1,0 +1,24 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    DBDOCTOR                                                         )
+(                                                                     )
+(    Drawing          : SensorBrd_Nov27-2.brd                         )
+(    Software Version : 25.1S050                                      )
+(    Date/Time        : Tue Dec  1 10:10:09 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+
+Number of Xnets before update: 0        after update: 0
+Number of Diff Pairs before update: 0   after update: 0
+
+ Purging all unused user-defined subclasses:
+ Number of empty subclasses deleted : 0.
+
+Regenerating DRC
+  Original DRC errors:   261
+  Updated DRC errors:    261
+  DRC elapsed time:      00:00:01
+
+0 warnings, 0 errors detected, 0 errors  fixed.
